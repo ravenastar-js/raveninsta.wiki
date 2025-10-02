@@ -7,4 +7,6 @@
 <hr>
 <h3>📦 <a href="/ravenastar-js/raveninsta/wiki/SETUP">INSTALAÇÃO RÁPIDA</a></h3>
 <hr>
+<h3>🎭 <a href="/ravenastar-js/raveninsta/wiki/ALT">PERFIL DE CAMUFLAGEM</a></h3>
+<hr>
 <h3>❓ <a href="/ravenastar-js/raveninsta/wiki/FAQ">FAQ</a></h3>
