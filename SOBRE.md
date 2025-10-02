@@ -22,7 +22,7 @@
 
 ## 🚀 Funcionalidades Principais
 
-- 🔄 **Mapeamento bidirecional** — Converte ID ⇄ Username automaticamente
+- 🔄 **Mapeamento bidirecional** — Converte Username ⇄ ID automaticamente
 - 🔍 **Detecção inteligente** — Reconhece o tipo de entrada e ajusta a operação
 - 📊 **Coleta de dados públicos** — Extrai informações básicas do perfil
 - 🖼️ **Captura opcional de tela** — Gera screenshot da página do perfil
