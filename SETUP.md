@@ -1,5 +1,11 @@
 ## 📦 Instalação Rápida
 
+<details>
+<summary>📥 Como instalar o NodeJS?</summary>
+
+- [COMO INSTALAR NODE JS NO WINDOWS?](https://youtu.be/-jft_9PlffQ)
+</details>
+
 ```bash
 npm i -g raveninsta          # ✅ Recomendado
 npm install -g raveninsta    # ✅ Completo
