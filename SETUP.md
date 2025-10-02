@@ -81,7 +81,40 @@ raveninsta --help
 raveninsta --version
 ```
 
-## 📁 Estrutura do Projeto
+## ⚠️ Recomendações de Segurança
+
+- **🔒 Use conta alternativa** - Crie uma conta específica para a ferramenta
+- **🚫 Evite conta pessoal** - Não use sua conta principal com dados sensíveis
+- **📁 Proteja os arquivos** - `session_data.json` e `session_key.bin` contêm tokens de acesso
+- **🔐 Não compartilhe** - Quem tiver os arquivos pode acessar a conta vinculada
+- **🧹 Limpe após uso** - Execute `raveninsta sair` para remover tokens
+- **⏰ Sessão temporária** - Tokens têm validade limitada pelo Instagram
+
+## 🎯 Fluxo de Trabalho Recomendado
+
+```bash
+# 1. Instalar a ferramenta
+npm install -g raveninsta
+
+# 2. Fazer login uma vez
+raveninsta login
+
+# 3. Verificar sessão
+raveninsta status
+
+# 4. Investigar perfis
+raveninsta buscar usuario-alvo
+raveninsta buscar 123456789 -o ./minha-investigacao
+
+# 5. Limpar sessão ao finalizar
+raveninsta sair
+```
+
+---
+
+<details>
+<summary>📁 Estrutura do Projeto</summary>
+
 
 ```
 raveninsta 📦
@@ -114,31 +147,4 @@ raveninsta 📦
         └── 📊 dados.json                # Dados completos em JSON (com histórico)
 ```
 
-## ⚠️ Recomendações de Segurança
-
-- **🔒 Use conta alternativa** - Crie uma conta específica para a ferramenta
-- **🚫 Evite conta pessoal** - Não use sua conta principal com dados sensíveis
-- **📁 Proteja os arquivos** - `session_data.json` e `session_key.bin` contêm tokens de acesso
-- **🔐 Não compartilhe** - Quem tiver os arquivos pode acessar a conta vinculada
-- **🧹 Limpe após uso** - Execute `raveninsta sair` para remover tokens
-- **⏰ Sessão temporária** - Tokens têm validade limitada pelo Instagram
-
-## 🎯 Fluxo de Trabalho Recomendado
-
-```bash
-# 1. Instalar a ferramenta
-npm install -g raveninsta
-
-# 2. Fazer login uma vez
-raveninsta login
-
-# 3. Verificar sessão
-raveninsta status
-
-# 4. Investigar perfis
-raveninsta buscar usuario-alvo
-raveninsta buscar 123456789 -o ./minha-investigacao
-
-# 5. Limpar sessão ao finalizar
-raveninsta sair
-```
+</details>
