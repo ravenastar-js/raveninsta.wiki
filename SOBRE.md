@@ -47,7 +47,7 @@
 
 ## 📄 Licença
 
-Este projeto está sob licença MIT. Veja o arquivo [LICENSE](../LICENSE) para detalhes.
+Este projeto está sob licença MIT. Veja o arquivo [LICENSE](../blob/main/LICENSE) para detalhes.
 
 ---
 
