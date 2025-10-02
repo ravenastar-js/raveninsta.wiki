@@ -45,15 +45,6 @@
 
 ---
 
-### 🔗 Links
-
-**📦 [Pacote NPM](https://www.npmjs.com/package/raveninsta)** |
-**💻 [Código Fonte](https://github.com/ravenastar-js/raveninsta)** |
-**📖 [WIKI](https://github.com/ravenastar-js/raveninsta/wiki)** |
-**❓ [FAQ](FAQ)**
-
----
-
 ## 📄 Licença
 
 Este projeto está sob licença MIT. Veja o arquivo [LICENSE](../LICENSE) para detalhes.
