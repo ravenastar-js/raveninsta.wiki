@@ -6,4 +6,5 @@
 <h3>📖 <a href="/ravenastar-js/raveninsta/wiki/SOBRE">SOBRE O PROJETO</a></h3>
 <hr>
 <h3>📦 <a href="/ravenastar-js/raveninsta/wiki/SETUP">INSTALAÇÃO RÁPIDA</a></h3>
+<hr>
 <h3>❓ <a href="/ravenastar-js/raveninsta/wiki/FAQ">FAQ</a></h3>
