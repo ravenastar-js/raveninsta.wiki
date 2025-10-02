@@ -54,8 +54,8 @@ raveninsta login
 ### 🔒 Arquivos de Sessão
 
 Após o login, são gerados na pasta `📁 auth/`:
-- **session_data.json** - Cookies e dados de sessão criptografados
-- **session_key.bin** - Chave de criptografia AES-256
+- `🔐 session_data.json` - Cookies e dados de sessão criptografados
+- `🔑 session_key.bin` - Chave de criptografia AES-256
 
 **ℹ️ Importante:** Esses arquivos contêm tokens de acesso à sua conta. Mantenha-os seguros e não compartilhe.
 
@@ -85,8 +85,8 @@ raveninsta --version
 
 - **🔒 Use conta alternativa** - Crie uma conta específica para a ferramenta
 - **🚫 Evite conta pessoal** - Não use sua conta principal com dados sensíveis
-- **📁 Proteja os arquivos** - `session_data.json` e `session_key.bin` contêm tokens de acesso
-- **🔐 Não compartilhe** - Quem tiver os arquivos pode acessar a conta vinculada
+- **🛡️ Proteja a pasta `📁 auth/`** - Contêm tokens de acesso
+- **🔐 Não compartilhe com ninguém** - Quem tiver os arquivos pode acessar a conta vinculada
 - **🧹 Limpe após uso** - Execute `raveninsta sair` para remover tokens
 - **⏰ Sessão temporária** - Tokens têm validade limitada pelo Instagram
 
