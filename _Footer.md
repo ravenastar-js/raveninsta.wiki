@@ -1,2 +1,2 @@
-[![Discord Badge](https://img.shields.io/badge/-Discord-57f287?style=flat-square&labelColor=1b1b1b&logo=discord&logoColor=57f287&link=https://discord.gg/FncVNprdgP)](https://discord.gg/FncVNprdgP)
+[![Discord Badge](https://img.shields.io/badge/-Discord-57f287?style=flat-square&labelColor=1b1b1b&logo=discord&logoColor=57f287&https://discord.gg/FncVNprdgP)](https://discord.gg/FncVNprdgP)
 [![linktr Badge](https://img.shields.io/badge/-RavenaStar-57f287?style=flat-square&labelColor=1b1b1b&logo=linktree&logoColor=57f287&link=https://discord.com/users/367893062812434432)](https://linktr.ee/ravenastar)
